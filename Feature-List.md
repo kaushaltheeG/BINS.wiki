@@ -42,7 +42,9 @@
 
 ## Bonus 
 * Notifications
-  * some CSS indicator over the channel or direct message if the user has not read the message 
+  * some CSS indicator over the channel or direct message if the user has not read the message
+* Theme toggling 
+  * between light and dark
 * Search Functionality 
   * allow the user to search through past messages 
 * Emojis/Reactions 
