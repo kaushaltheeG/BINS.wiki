@@ -35,7 +35,7 @@
 
 ### 6. Group Chat (1/5/23 day)
 * Utilize live chat and direct message ability to allow the user to send a message to multiple people
-* The multi-people direct message will appear under the direct messages section  
+* The group chat will appear under the direct messages section  
 * Members of the group can be added or removed 
 
 ### 7. Production README (0.5 days) (1/13/23)
