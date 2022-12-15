@@ -11,20 +11,20 @@
   * user cannot access the app's features without being signed in
   * If not logged in, the user is redirected to the sign-up/sign-in page
 * Demo Login 
-  * Allow the user to demo the app with preset workplaces and channels
+  * Allow the user to demo the app with preset work areas and channels
      * Demo abilities will be implemented alongside the non-demo feature
 
-### 3. Workspaces and Live Chat (4 days) (12/26/23 to 12/29/23)
+### 3. Work Area and Live Chat (4 days) (12/26/23 to 12/29/23)
 * Once logged in, the user is taken to their main screen
-* User able to add and toggle between workspaces 
-* Able to see other users' part of the workspace
+* User able to add and toggle between work areas
+* Able to see other users' within the work area
 * User is able to see, retrieve, and send messages in real-time via WebSockets 
 * Chatting ability will be functional on one page till channels are implemented 
 
 ### 4. Channels (3 days) (12/30/22 to 1/2/23)
-* User is able to see the specified channels within a specific workspace 
+* User is able to see the specified channels within a specific work area 
 * Live chat will be refactored so that messages render to the specified channel
-* Users are able to create channels, add other users, make the channel public or private, and delete the channel within a workspace
+* Users are able to create channels, add other users, make the channel public or private, and delete the channel within a work area
 * Users are able to join and leave a channel
    * If the channel is private, a user can request to be added 
 
@@ -45,6 +45,7 @@
   * some CSS indicator over the channel or direct message if the user has not read the message
 * Theme toggling 
   * between light and dark
+* Direct message Thread
 * Search Functionality 
   * allow the user to search through past messages 
 * Emojis/Reactions 
