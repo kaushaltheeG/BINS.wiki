@@ -17,7 +17,7 @@
 ### 3. Workspaces and Live Chat (4 days)
 * Once logged in, the user is taken to their main screen
 * User able to add and toggle between workspaces 
-* Able to see other users subscribed to the workspace
+* Able to see other users' part of the workspace
 * User is able to see, retrieve, and send messages in real-time via WebSockets 
 * Chatting ability will be functional on one page till channels are implemented 
 
