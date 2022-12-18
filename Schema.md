@@ -93,7 +93,7 @@ Associations:
 > has_many: :messages 
 
 
-## 4. Messages: 
+## 4. Messages
 | column name  | data type | details                                             |
 |--------------|-----------|-----------------------------------------------------|
 | id           | integer   | null: false                                         |
