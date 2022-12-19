@@ -6,6 +6,6 @@
 
 * [Feature List](Feature-list)
 * [Schema](Schema)
-* Sample State
+* [Sample State](Sample-state)
 * Frontend routes and components
 * Backend Routes
