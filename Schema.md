@@ -12,9 +12,9 @@
 
 Validations: 
   <br />
-  >   :email, :session_token,  presences: true, uniqueness: true
+  >   :email, :session_token,  presence: true, uniqueness: true
 
-  > :password_digest, :name, presences: true
+  > :password_digest, :name, presence: true
 
 Associations:
  <br />
@@ -45,9 +45,9 @@ Associations:
 ### Workarea Model 
 Validations: 
   <br />
-  > :name,  presences: true
+  > :name,  presence: true
 
-  > :owner_id, presences: true, uniqueness: true
+  > :owner_id, presence: true, uniqueness: true
 
 Associations:
  <br />
@@ -76,9 +76,11 @@ Associations:
 ### Pod Model 
 Validations: 
   <br />
-  > :name, :private,  presences: true
+  > :name,  presence: true 
 
-  > :admin_id, workarea_id, presences: true, uniqueness: true
+  > :private, inclusion: [true, false]
+
+  > :admin_id, workarea_id, presence: true, uniqueness: true
 
 Associations:
  <br />
@@ -105,11 +107,11 @@ Associations:
 ### Message Model 
 Validations: 
   <br />
-  > :body, :message_type,  presences: true
+  > :body, :message_type,  presence: true
 
-  > :author_id, presences: true, uniqueness: true
+  > :author_id, presence: true, uniqueness: true
 
-  > :message_key, presences: true, polymorphic: true
+  > :message_key, presence: true, polymorphic: true
 
 Associations:
  <br />
@@ -127,7 +129,7 @@ Associations:
 ### Direct Message Model 
 Validations 
 <br />
-> workarea_id, presences: true, uniqueness: true
+> workarea_id, presence: true, uniqueness: true
 
 Associations 
 <br />
@@ -150,7 +152,7 @@ Associations
 ### Group Chat Model 
 Validations 
 <br />
-> workarea_id, presences: true, uniqueness: true
+> workarea_id, presence: true, uniqueness: true
 
 Associations 
 <br />
@@ -174,7 +176,7 @@ Associations
 ### Membership Model 
 Validations 
 <br />
-> user_id, membership_type, membership_key, presences: true
+> user_id, membership_type, membership_key, presence: true
 
 > user_id, uniqueness: true 
 
@@ -196,7 +198,7 @@ Associations
 ### Thread Model
 Validations 
 <br />
-> user_id, parent_message_id, presences: true, uniqueness: true 
+> user_id, parent_message_id, presence: true, uniqueness: true 
 
 Associations 
 <br />
