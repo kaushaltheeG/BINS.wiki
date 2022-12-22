@@ -18,7 +18,7 @@ Validations:
 
 Associations:
  <br />
-> has_many :memeberships
+> has_many :memberships
 
 > has_many: :owned_workareas  
 
