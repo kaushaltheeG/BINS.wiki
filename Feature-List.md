@@ -17,7 +17,8 @@
 ### 3. Work Area and Live Chat (4 days) (12/26/23 to 12/29/23)
 * Once logged in, the user is taken to their main screen
 * User able to add and toggle between work areas
-* Able to see other users' within the work area
+* Able create new work areas
+* Able to leave current work area
 * User is able to see, retrieve, and send messages in real-time via WebSockets 
 * Chatting ability will be functional on one page till pods are implemented 
 
