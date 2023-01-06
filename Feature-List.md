@@ -1,7 +1,7 @@
 # Feature List 
 
 ### 1. Deploying (0.5 days) (1/13/23)
-* Platform: TBD
+* Platform: Render
 
 ### 2. Authentication and Main Page (3 days)(12/23/22 to 12/26/22)
 * Set up the Backend database schema and required validations
@@ -14,30 +14,35 @@
   * Allow the user to demo the app with preset work areas and pods.
      * Demo abilities will be implemented alongside the non-demo feature
 
-### 3. Work Area and Live Chat (4 days) (12/26/23 to 12/29/23)
+### 3. Work Area and Live Chat (4 days) (12/26/23 to 12/29/23) ~ CRU
 * Once logged in, the user is taken to their main screen
-* User able to add and toggle between work areas
-* Able create new work areas
-* Able to leave current work area
+* Able to **create** new work areas 
+   * Able to **create** and **toggle** 
+* Able to **leave** the current work area
+* Able to **toggle** between work areas 
+* Users can **join** work area they are not subscribed to
+* Users & newly created users can **join** a work area and be automatically added to all public pods 
 * User is able to see, retrieve, and send messages in real-time via WebSockets 
 * Chatting ability will be functional on one page till pods are implemented 
 
-### 4. Pods(channels) (3 days) (12/30/22 to 1/2/23)
-* User is able to see the specified pod within a specific work area 
+### 4. Pods(channels) (3 days) (12/30/22 to 1/2/23) ~ CRUD
+* User is able to **see** the specified pod within a specific work area 
 * Live chat will be refactored so that messages render to the specified pod
-* Users are able to create pods, add other users, make pods public or private, and delete pods within a work area
-* Users are able to join and leave a pods
-   * If the pod is private, a user can request to be added 
+* Users are able to **create**, **add** other users, make public or private, **delete** (admin only), and **edit** pods within a work area.
+* Users are able to **destroy** their membership from a pods
 
-### 5. Direct Message (2 days) (1/2/23 to 1/4/23)
-* Utilize the live-chat ability to allow the user to message a specified user 
+### 5. Direct Message & Group Chat (2 days) (1/2/23 to 1/4/23) ~ CRUD
+* Utilize the live-chat ability to allow the user to message a specified user or multiple people
 * Messages between users are stored in the database
-* User will be able to create, read, edit and delete messages
+* Able to **leave** or **add** work area members to a group chat
+* User will be able to **create** a direct message/group chat with or without a message prefilled
+   * Will be able to **find** preexisting direct message/group chat
 
-### 6. Group Chat (1/5/23 day)
-* Utilize live chat and direct message ability to allow the user to send a message to multiple people
-* The group chat will appear under the direct messages section  
-* Members of the group can be added or removed 
+
+### 6. Messages (1/5/23 day) ~ CRUD
+* Be able to **see** messages within a pod or direct message via WebSockets effectively 
+* Able to **create**, **edit**, and **delete** a message 
+
 
 ### 7. Production README (0.5 days) (1/13/23)
 
